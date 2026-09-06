@@ -6,7 +6,7 @@ The regression system is built to allow puppies to give up much more of their co
 * Wetting (While Diapered): -1.75%
 * Soiling (Non Diapered): -50%
 * Soiling (While Diapered): -100%
-* Wearing Soiled Diaper: -0.1% [1](https://github.com/srcfur/PuppyCraft/wiki/Regression#notes)
+* Wearing Soiled Diaper: -0.1% [[1]](https://github.com/srcfur/PuppyCraft/wiki/Regression#notes)
 * Drinking Milk From Baby Bottle: -0.3%
 * Drinking FOY water from Baby Bottle: -300%
 
