@@ -10,4 +10,5 @@ The regression system is built to allow puppies to give up much more of their co
 * Drinking Milk From Baby Bottle: -0.3%
 * Drinking FOY water from Baby Bottle: -300%
 
+### Notes
 [1] Worn soiled diaper events occur 1 time per second, or once every 20 ticks.
