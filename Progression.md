@@ -28,3 +28,9 @@ Each diaper follows a general recipe of 6x diaper back sheets, that line the top
 Down here we have the recolors
 * Bunnyhopps: 1x Megamax, 2x Pink Dye
 * Subspace: 1x Megamax, 1x Pink Dye, 1x Purple Dye
+
+## Fountain Of Youth
+The fountain of youth is meant to be a late stage progression tool. Can be used to spawn diapers, make new gems, or other funky effects!
+* Diamond: Gives diaper bag with random mid-high tier diaper, more diamonds give more diapers in the bag. Max of 10 diapers!
+* Emerald: Gives Gem Of Maturity
+* Salt: Gives Absorbent Polymer
