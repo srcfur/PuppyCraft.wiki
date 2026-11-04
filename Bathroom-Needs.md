@@ -13,3 +13,6 @@ The bowels is a much quieter need, as it builds when the player eats. Based on h
 
 ## Accidents
 Accidents are raised by either the bladder or bowels overflowing. In which they have their own effects, but if wearing a diaper. These effects will be negated. Diapers when wet, will absorb the urine if adequate unused sap is left in the diaper. If not, it will cause the diaper to leak. If you soil your diaper, it will ALWAYS catch it. But the diaper will gain the soiled effect, meaning that the diaper will decay rather quickly. On top of that you will lose 1 hygiene and 10 maturity score each second that you are wearing a soiled diaper!
+
+## Bedwetting
+Bedwetting gets reworked in 3.0.2, which now happens based on your <img width="24" height="24" alt="Maturity Level Sprite" src="https://github.com/user-attachments/assets/68336a8c-ad44-40c0-8785-f873a9afa244" />maturity level. If below level 18, you will have a chance to wet the bed while sleeping by various margins. In general being more likely the lower level you are. Having a dry night increases your maturity, but wetting the bed will not decrease it.
